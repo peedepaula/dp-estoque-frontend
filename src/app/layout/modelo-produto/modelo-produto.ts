@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, EventEmitter, Output } from '@angular/core';
 
 @Component({
   selector: 'app-modelo-produto',
@@ -6,4 +6,11 @@ import { Component } from '@angular/core';
   templateUrl: './modelo-produto.html',
   styleUrl: './modelo-produto.scss',
 })
-export class ModeloProduto {}
+export class ModeloProduto {
+  @Output() mostrarProduto = new EventEmitter<void>();
+
+  mostrarProdutoFuncao(){
+    this.mostrarProduto.emit();
+  }
+
+}

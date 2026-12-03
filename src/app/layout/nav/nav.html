@@ -1,1 +1,42 @@
-<p>nav works!</p>
+<nav class="corpo-nav">
+    <div class="logo-fundo">
+        <p class="texto-logo">DPestoque</p>
+    </div>
+
+    <nav class="nav-sessoes">
+        <a routerLink="/geral" routerLinkActive="ativo" class="link-sessao">
+            <span class="icon-sessao">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-category-2"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M14 4h6v6h-6l0 -6" /><path d="M4 14h6v6h-6l0 -6" /><path d="M14 17a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" /><path d="M4 7a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" /></svg>
+            </span>
+            Geral
+        </a>
+        <a routerLink="/estoque" routerLinkActive="ativo" class="link-sessao">
+            <span class="icon-sessao">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-building-warehouse"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M3 21v-13l9 -4l9 4v13" /><path d="M13 13h4v8h-10v-6h6" /><path d="M13 21v-9a1 1 0 0 0 -1 -1h-2a1 1 0 0 0 -1 1v3" /></svg>
+            </span>
+            Estoque
+        </a>
+        <a routerLink="/registros" routerLinkActive="ativo" class="link-sessao">
+            <span class="icon-sessao">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-logs"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M4 12h.01" /><path d="M4 6h.01" /><path d="M4 18h.01" /><path d="M8 18h2" /><path d="M8 12h2" /><path d="M8 6h2" /><path d="M14 6h6" /><path d="M14 12h6" /><path d="M14 18h6" /></svg>
+            </span>
+            Registros
+        </a>
+    </nav>
+
+    <div class="nav-perfil">
+        <div class="img-perfil">
+            p
+        </div>
+
+        <div class="dados">
+            <p class="dado-1">Pedro</p>
+            <p class="dado-2">peedepaula13@gmail.com</p>
+        </div>
+        <button class="sair">
+            <div class="icon-sair">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-logout-2"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M10 8v-2a2 2 0 0 1 2 -2h7a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-7a2 2 0 0 1 -2 -2v-2" /><path d="M15 12h-12l3 -3" /><path d="M6 15l-3 -3" /></svg>
+            </div>
+        </button>
+    </div>
+</nav>

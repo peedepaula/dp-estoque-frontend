@@ -1,0 +1,116 @@
+.corpo-nav{
+    width: 100%;
+    height: 100%;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 68px;
+    box-sizing: border-box;
+    padding: 32px 22px;
+    background-color: var(--cor-subfundo-padrao);
+    border-right: solid 1px var(--cor-borda-componente);
+
+    .logo-fundo{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        .texto-logo{
+            font-size: 22px;
+            font-weight: 500;
+            color: var(--cor-texto-tema);
+        }
+    }
+
+    .nav-sessoes{
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+
+        .link-sessao{
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--cor-texto-tema);
+            text-decoration: none;
+            cursor: pointer;
+            transition: all ease 0.5s;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 16px;
+            box-sizing: border-box;
+            border-radius: 5px;
+
+            &:hover{
+                opacity: 0.7;
+            }
+
+            &.ativo{
+                color: white;
+                background-color: var(--cor-texto-tema);
+            }
+
+            .icon-sessao{
+                width: 18px;
+                height: 18px;
+            }
+        }
+    }
+
+    .nav-perfil{
+        margin-top: auto;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 8px;
+
+        .img-perfil{
+            height: 50px;
+            width: 50px;
+            border-radius: 100px;
+            background-color: var(--cor-texto-tema);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 10px;
+        }
+
+        .dados{
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+
+            .dado-1{
+                font-size: 13px;
+                font-weight: 500;
+                color: var(--cor-texto-cinza-1);
+            }
+
+            .dado-2{
+                font-size: 8px;
+                color: var(--cor-texto-cinza-2);
+            }
+        }
+
+        .sair{
+            border: none;
+            background: none;
+            cursor: pointer;
+            transition: all ease 0.5s;
+            flex-shrink: 0;
+            margin-left: auto;
+
+            &:hover{
+                opacity: 0.7;
+            }
+
+            .icon-sair{
+                width: 20px;
+                height: 20px;
+                color: var(--cor-texto-tema);
+            }
+        }
+    }
+}

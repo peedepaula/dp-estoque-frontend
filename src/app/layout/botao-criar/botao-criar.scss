@@ -1,0 +1,42 @@
+.fundo-botao-criar{
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+
+    .frase-botao{
+        font-size: 14px;
+        font-weight: 500;
+        padding: 8px 16px;
+        border-radius: 100px;
+        background-color: var(--cor-fundo-padrao);
+        color: var(--cor-fundo-botao-tema);
+        border: solid 1px var(--cor-borda-componente);
+    }
+
+    .botao-criar{
+        width: 55px;
+        height: 55px;
+        border-radius: 100px;
+        background-color: var(--cor-fundo-padrao);
+        border: solid 1px var(--cor-borda-componente);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+        transition: all ease 0.4s;
+
+        &:hover{
+            opacity: 0.7;
+        }
+
+        .icon-botao{
+            width: 14px;
+            height: 14px;
+            color: var(--cor-fundo-botao-tema);
+        }
+    }
+}

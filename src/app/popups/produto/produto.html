@@ -1,0 +1,75 @@
+<main class="corpo-fundo-produto">
+    <h4 class="titulo-produto-aberto">
+        <span class="icon-voltar" (click)="fecharProdutoComponente()">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-chevron-left"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M15 6l-6 6l6 6" /></svg>
+        </span>
+
+        <span class="icon-sessao">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-box"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M12 3l8 4.5l0 9l-8 4.5l-8 -4.5l0 -9l8 -4.5" /><path d="M12 12l8 -4.5" /><path d="M12 12l0 9" /><path d="M12 12l-8 -4.5" /></svg>
+        </span>
+        Produto
+    </h4>
+
+    <div class="grid-linha-1">
+        <div class="conteudo-midia">
+            <div class="grid-midia">
+                @for (foto of [].constructor(5); track $index) {
+                    <img src="/painel-solar.jpg" alt="Fotos produto" class="midia-minimizada">
+                }
+            </div>
+
+            <img src="/painel-solar.jpg" alt="Foto principal produto" class="midia-aberta" (click)="mostrarFotoPrincipal('/painel-solar.jpg')">
+        </div>
+
+        <div class="conteudo-dados-fundo">
+            <div class="conteudo-dados-1">
+                <h3 class="nome-produto">Painel solar</h3>
+                <h5 class="descricao-produto">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ab ipsam facere illo corrupti rerum architecto labore dolorum unde rem explicabo, blanditiis sint atque porro recusandae id assumenda aliquam, illum placeat.</h5>
+            </div>
+
+            <div class="conteudo-dados-2">
+                <p class="detalhes-produtos">Quantidade: <span class="detalhe-dado">30</span></p>
+                <p class="detalhes-produtos">Valor mínimo: <span class="detalhe-dado">R$: 100,00</span></p>
+                <p class="detalhes-produtos">Valor máximo: <span class="detalhe-dado">R$: 200,00</span></p>
+                <p class="detalhes-produtos">Localização: <span class="detalhe-dado">Av. Antônio Carlos Benjamin dos Santos</span></p>
+                <p class="detalhes-produtos">Estado: <span class="detalhe-dado">Novo</span></p>
+                <p class="detalhes-produtos">Vendidos: <span class="detalhe-dado">5/30</span></p>
+            </div>
+
+            <div class="botoes">
+                <button class="botao">Editar</button>
+                <button class="botao apagar">Apagar</button>
+            </div>
+        </div> 
+    </div>
+
+    <div class="localizacao">
+        <h4 class="titulo-produto-aberto">
+            <span class="icon-sessao">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-brand-google-maps"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M9.5 9.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0" /><path d="M6.428 12.494l7.314 -9.252" /><path d="M10.002 7.935l-2.937 -2.545" /><path d="M17.693 6.593l-8.336 9.979" /><path d="M17.591 6.376c.472 .907 .715 1.914 .709 2.935a7.263 7.263 0 0 1 -.72 3.18a19.085 19.085 0 0 1 -2.089 3c-.784 .933 -1.49 1.93 -2.11 2.98c-.314 .62 -.568 1.27 -.757 1.938c-.121 .36 -.277 .591 -.622 .591c-.315 0 -.463 -.136 -.626 -.593a10.595 10.595 0 0 0 -.779 -1.978a18.18 18.18 0 0 0 -1.423 -2.091c-.877 -1.184 -2.179 -2.535 -2.853 -4.071a7.077 7.077 0 0 1 -.621 -2.967a6.226 6.226 0 0 1 1.476 -4.055a6.25 6.25 0 0 1 4.811 -2.245a6.462 6.462 0 0 1 1.918 .284a6.255 6.255 0 0 1 3.686 3.092" /></svg>
+            </span>
+            Localização    
+        </h4>
+
+        <div class="mapa-endereco">
+            <iframe
+                class="mapa-fundo"
+                title="Localização do produto"
+                src="https://www.google.com/maps?q=avenida+antonio+carlos+benjamin+dos+santos,+1700,+São+Paulo&z=15&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+            </iframe>
+            <h6 class="endereco">Av. Antônio Carlos Benjamin dos Santos</h6>
+        </div>
+    </div>
+
+    @if(mostrarFoto && fotoParaAbrir){
+        <section class="pop-up">
+            <app-foto-aberta
+            (fecharFoto)="fecharFoto()"
+            [fotoRecebida]="fotoParaAbrir">
+            </app-foto-aberta>
+        </section>
+    }
+</main>

@@ -1,0 +1,178 @@
+.corpo-fundo-produto{
+    width: calc(100% - 280px);
+    height: 100%;
+    background-color: var(--cor-fundo-padrao);
+    flex-shrink: 0;
+    box-sizing: border-box;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    overflow-y: auto;
+    animation: aparecerSuave 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+
+    .titulo-produto-aberto{
+        font-size: 22px;
+        font-weight: 700;
+        color: var(--cor-texto-tema);
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 8px;
+
+        .icon-voltar{
+            width: 30px;
+            height: 30px;
+            cursor: pointer;
+            transition: all ease 0.4s;
+
+            &:hover{
+                opacity: 0.7;
+            }
+        }
+
+        .icon-sessao{
+            width: 30px;
+            height: 30px;
+        }
+    }
+
+    .grid-linha-1{
+        display: grid;
+        grid-template-columns: 1.3fr 1fr;
+        gap: 32px;
+
+        .conteudo-midia{
+            display: grid;
+            grid-template-columns: 80px minmax(0, 1fr);
+            column-gap: 16px;
+            align-items: start;
+
+            .grid-midia{
+                display: flex;
+                flex-direction: column;
+                gap: 3px;
+
+                .midia-minimizada{
+                    width: 80px;
+                    aspect-ratio: 1 / 1;
+                    flex-shrink: 0;
+                    object-fit: cover;
+                    border: solid 1px var(--cor-borda-componente);
+                    border-radius: 5px;
+                    cursor: pointer;
+                }
+                
+            }
+
+            .midia-aberta{
+                width: 100%;
+                aspect-ratio: 1 / 1;
+                object-fit: cover;
+                border: solid 1px var(--cor-borda-componente);
+                border-radius: 5px;
+                cursor: pointer;
+            }
+        }
+
+        .conteudo-dados-fundo{
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
+        }
+
+        .conteudo-dados-1{
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+
+            .nome-produto{
+                font-size: 22px;
+                font-weight: 450;
+                color: var(--cor-texto-cinza-1);
+            }
+
+            .descricao-produto{
+                font-size: 14px;
+                font-weight: 400;
+                color: var(--cor-texto-cinza-2);
+            }
+        }
+
+        .conteudo-dados-2{
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+
+            .detalhes-produtos{
+                font-size: 15px;
+                font-weight: 500;
+                color: var(--cor-texto-cinza-2);
+
+                .detalhe-dado{
+                    font-size: 14px;
+                    font-weight: 400;
+                    color: var(--cor-texto-cinza-2);
+                }
+            }
+        }
+
+        .botoes{
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 12px;
+
+            .botao{
+                border: none;
+                padding: 12px 32px;
+                background-color: var(--cor-azul-padrao);
+                color: var(--cor-texto-branco);
+                font-size: 13px;
+                font-weight: 500;
+                border-radius: 5px;
+                cursor: pointer;
+                transition: all ease 0.4s;
+
+                &.apagar{
+                    background-color: var(--cor-vermelho-padrao);
+                }
+
+                &:hover{
+                    opacity: 0.7;
+                }
+            }
+        }
+    }
+
+    .localizacao{
+        display: flex;
+        flex-direction: column;
+        gap: 32px;
+        margin-top: 32px;
+
+        .mapa-endereco{
+            display: flex;
+            flex-direction: row;
+            gap: 8px;
+
+            .mapa-fundo{
+                width: 300px;
+                height: 300px;
+                border-radius: 5px;
+                background-color: var(--cor-subfundo-padrao);
+                border: solid 1px var(--cor-borda-componente);
+                display: block;
+                flex-shrink: 0;
+            }
+
+            .endereco{
+                font-size: 16px;
+                font-weight: 550;
+                color: var(--cor-texto-cinza-1);
+                margin-top: 12px;
+            }
+        }
+
+    }
+}

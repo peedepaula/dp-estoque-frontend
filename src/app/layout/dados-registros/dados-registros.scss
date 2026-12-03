@@ -1,0 +1,81 @@
+.corpo-dados-registros{
+    width: 100%;
+    height: 400px;
+    background-color: var(--cor-subfundo-padrao);
+    border: solid 1px var(--cor-borda-componente);
+    border-radius: 5px;
+    box-sizing: border-box;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+
+    .titulo-dados{
+        font-size: 18px;
+        font-weight: 500;
+        color: var(--cor-texto-tema);
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 8px;
+
+        .icon-titulo{
+            width: 18px;
+            height: 18px;
+            color: var(--cor-texto-tema);
+        }
+    }
+
+    .grid-dados{
+        margin-top: 22px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 16px;
+        row-gap: 42px;
+        width: 100%;
+
+        .coluna-dados{
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+
+            .p-dado{
+                font-size: 14px;
+                font-weight: 500;
+                color: var(--cor-texto-cinza-1);
+            }
+
+            .h4-dado{
+                font-size: 18px;
+                margin-left: 3px;
+                color: var(--cor-texto-cinza-2);
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+                gap: 8px;
+                white-space: nowrap;
+
+                .seta{
+                    width: 18px;
+                    height: 18px;
+                    color: var(--cor-verde-padrao);
+
+                    &.compra{
+                        color: var(--cor-vermelho-padrao);
+                    }
+                }
+
+                .icon-item{
+                    width: 18px;
+                    height: 18px;
+                    color: var(--cor-verde-padrao);
+
+                    &.compra{
+                        color: var(--cor-vermelho-padrao);
+                    }
+                }
+            }
+        }
+    }
+}
