@@ -6,4 +6,8 @@ import { Component } from '@angular/core';
   templateUrl: './acao-notificacao.html',
   styleUrl: './acao-notificacao.scss',
 })
-export class AcaoNotificacao {}
+export class AcaoNotificacao {
+  tipoAcao: string = 'acerto';
+  tituloAcao: string = 'Salvo com sucesso!';
+  subtituloAcao: string = 'Usuário foi registrado com sucesso.';
+}

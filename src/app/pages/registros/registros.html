@@ -14,7 +14,8 @@
         <div class="registros">
             <div class="fundo-registros">
                 @for (registro of [].constructor(12); track $index) {
-                    <app-modelo-registro></app-modelo-registro>
+                    <app-modelo-registro
+                    (mostrarRegistro)="mostrarRegistroFuncao()"></app-modelo-registro>
                 }
             </div>
 
@@ -23,4 +24,11 @@
 
         <app-botao-criar [fraseBotao]="'Criar Registro'"></app-botao-criar>
     </div>
+
+    @if(mostrarRegistro){
+        <section class="pop-up">
+            <app-registro
+            (fecharPopup)="fecharPopup()"></app-registro>
+        </section>
+    }
 </main>

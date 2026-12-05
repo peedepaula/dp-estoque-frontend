@@ -38,7 +38,7 @@
 
             <div class="botoes">
                 <button class="botao">Editar</button>
-                <button class="botao apagar">Apagar</button>
+                <button class="botao apagar" (click)="mostrarApagarProduto()">Apagar</button>
             </div>
         </div> 
     </div>
@@ -70,6 +70,13 @@
             (fecharFoto)="fecharFoto()"
             [fotoRecebida]="fotoParaAbrir">
             </app-foto-aberta>
+        </section>
+    }
+
+    @if(mostrarConfirmacao){
+        <section class="pop-up">
+            <app-confirmacao
+            (fecharPopup)="fecharPopupConfirmacao()"></app-confirmacao>
         </section>
     }
 </main>

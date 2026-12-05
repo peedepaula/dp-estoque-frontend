@@ -1,0 +1,52 @@
+<section class="corpo-popup">
+    <header class="header-pop-up">
+        <h3 class="titulo-popup">Registro</h3>
+        <button class="botao-x" (click)="fecharPopupFuncao()">
+            <div class="icon-x">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-x"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M18 6l-12 12" /><path d="M6 6l12 12" /></svg>
+            </div>
+        </button>
+    </header>
+
+    <div class="conteudo-popup">
+        <div class="topo-registro">
+            <h5 class="tipo-registro">Venda</h5>
+            <h6 class="data">10/10/2026</h6>
+        </div>
+
+        <div class="dados-registro">
+            <div class="nome-dado-registro">
+                <p class="nome-registro">Valor:</p>
+                <h4 class="dado-1-registro">+ R$: 100,00</h4>
+            </div>
+
+            <div class="nome-dado-registro">
+                <p class="nome-registro">Descrição:</p>
+                <h4 class="dado-2-registro">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ab ipsam facere illo corrupti rerum architecto labore dolorum unde rem explicabo, blanditiis sint atque porro recusandae id assumenda aliquam, illum placeat.</h4>
+            </div>
+
+            <div class="grid-produto-quantidade">
+                <div class="nome-dado-registro">
+                    <p class="nome-registro">Produto:</p>
+                    <h4 class="dado-1-registro">Chapa de aço</h4>
+                </div>
+                <div class="nome-dado-registro">
+                    <p class="nome-registro">Quantidade:</p>
+                    <h4 class="dado-1-registro">12</h4>
+                </div>
+            </div>
+        </div>
+
+        <div class="botoes">
+            <button class="botao-registro">Editar</button>
+            <button class="botao-registro apagar" (click)="mostrarApagarRegistro()">Apagar</button>
+        </div>
+    </div>
+
+    @if(mostrarConfirmacao){
+        <section class="pop-up">
+            <app-confirmacao
+            (fecharPopup)="fecharPopupConfirmacao()"></app-confirmacao>
+        </section>
+    }
+</section>

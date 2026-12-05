@@ -1,0 +1,110 @@
+.corpo-confirmacao{
+    width: 400px;
+    height: auto;
+    border-radius: 5px;
+    background-color: var(--cor-subfundo-padrao);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    box-sizing: border-box;
+    padding: 16px;
+    gap: 22px;
+    animation: aparecerSuave 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+
+    .header-confirmacao{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+
+        .titulo-confirmacao{
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--cor-texto-tema);
+        }
+
+        .botao-x{
+            background: none;
+            border: none;
+            cursor: pointer;
+            transition: all ease 0.4s;
+            position: absolute;
+            right: 0;
+
+            &:hover{
+                opacity: 0.7;
+            }
+
+            .icon-x{
+                width: 18px;
+                height: 18px;
+                color: var(--cor-texto-cinza-1);
+            }
+        }
+    }
+
+    .dados{
+        display: flex;
+        flex-direction: column;
+        gap: 9px;
+
+        .titulo-confirmacao{
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--cor-texto-cinza-1);
+        }
+
+        .descricao-confirmacao{
+            font-size: 14px;
+            color: var(--cor-texto-cinza-2);
+            box-sizing: border-box;
+            padding: 0 6px;
+        }
+    }
+
+    .botoes-confirmacao{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 12px;
+        margin-left: auto;
+        margin-top: 28px;
+
+        .botao-confirmacao{
+            padding: 10px 32px;
+            border-radius: 5px;
+            border: solid 1px var(--cor-borda-componente);
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--cor-texto-tema);
+            background-color: var(--cor-fundo-padrao);
+            cursor: pointer;
+            transition: all ease 0.4s;
+
+            &:hover{
+                opacity: 0.7;
+            }
+        }
+
+        .botao-confirmacao-2{
+            padding: 10px 32px;
+            border-radius: 5px;
+            border: none;
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--cor-texto-botao-branco);
+            background-color: var(--cor-azul-padrao);
+            cursor: pointer;
+            transition: all ease 0.4s;
+
+            &:hover{
+                opacity: 0.7;
+            }
+
+            &.apagar{
+                background-color: var(--cor-vermelho-padrao);
+            }
+        }
+    }
+}

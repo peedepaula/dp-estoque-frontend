@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, EventEmitter, Output } from '@angular/core';
 
 @Component({
   selector: 'app-modelo-registro',
@@ -6,4 +6,11 @@ import { Component } from '@angular/core';
   templateUrl: './modelo-registro.html',
   styleUrl: './modelo-registro.scss',
 })
-export class ModeloRegistro {}
+export class ModeloRegistro {
+  @Output() mostrarRegistro = new EventEmitter<void>();
+
+  mostrarRegistroFuncao(){
+    this.mostrarRegistro.emit();
+  }
+
+}

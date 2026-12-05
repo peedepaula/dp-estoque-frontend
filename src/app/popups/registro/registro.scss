@@ -1,0 +1,137 @@
+.corpo-popup{
+    background-color: var(--cor-subfundo-padrao);
+    width: 450px;
+    height: auto;
+    padding: 16px;
+    box-sizing: border-box;
+    border-radius: 5px;
+    animation: aparecerSuave 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+
+    .header-pop-up{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        width: 100%;
+
+        .titulo-popup{
+            font-size: 16px;
+            font-weight: 500;
+            color: var(--cor-texto-tema);
+        }
+
+        .botao-x{
+            background: none;
+            border: none;
+            cursor: pointer;
+            transition: all ease 0.4s;
+            position: absolute;
+            right: 0;
+
+            &:hover{
+                opacity: 0.7;
+            }
+
+            .icon-x{
+                width: 18px;
+                height: 18px;
+                color: var(--cor-texto-cinza-1);
+            }
+        }
+    }
+
+    .conteudo-popup{
+        display: flex;
+        flex-direction: column;
+        padding: 32px 0 0 0;
+
+        .topo-registro{
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-between;
+
+            .tipo-registro{
+                font-size: 14px;
+                font-weight: 500;
+                padding: 8px 16px;
+                border-radius: 5px;
+                color: var(--cor-texto-botao-branco);
+                background-color: var(--cor-verde-padrao);
+            }
+
+            .data{
+                font-size: 12px;
+                color: var(--cor-texto-cinza-2);
+            }
+        }
+
+        .dados-registro{
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
+            max-height: calc(100vh - 350px);
+            overflow-y: auto;
+            margin-top: 32px;
+
+            .nome-dado-registro{
+                display: flex;
+                flex-direction: column;
+                gap: 8px;
+
+                .nome-registro{
+                    font-size: 12px;
+                    color: var(--cor-texto-cinza-2);
+                }
+
+                .dado-1-registro{
+                    font-size: 18px;
+                    font-weight: 450;
+                    padding-left: 3px;
+                    color: var(--cor-texto-cinza-1);
+                }
+
+                .dado-2-registro{
+                    font-size: 14px;
+                    padding-left: 3px;
+                    color: var(--cor-texto-cinza-1);
+                }
+            }
+
+            .grid-produto-quantidade{
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 16px;
+            }
+        }
+
+        .botoes{
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+            margin-top: 84px;
+
+            .botao-registro{
+                padding: 10px 32px;
+                width: 100%;
+                font-size: 14px;
+                font-weight: 500;
+                color: var(--cor-texto-botao-branco);
+                background-color: var(--cor-azul-padrao);
+                border: none;
+                transition: all ease 0.4s;
+                cursor: pointer;
+                border-radius: 5px;
+
+                &:hover{
+                    opacity: 0.7;
+                }
+
+                &.apagar{
+                    background-color: var(--cor-vermelho-padrao);
+                }
+            }
+        }
+    }
+}
