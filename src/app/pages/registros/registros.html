@@ -22,13 +22,21 @@
             <app-dados-registros></app-dados-registros>
         </div>
 
-        <app-botao-criar [fraseBotao]="'Criar Registro'"></app-botao-criar>
+        <app-botao-criar [fraseBotao]="'Criar Registro'" (click)="mostrarPopupRegistroFuncao()"></app-botao-criar>
     </div>
 
     @if(mostrarRegistro){
         <section class="pop-up">
             <app-registro
-            (fecharPopup)="fecharPopup()"></app-registro>
+            (fecharPopup)="fecharPopup()"
+            (mostrarPopupRegistro)="mostrarPopupRegistroFuncao()"></app-registro>
+        </section>
+    }
+
+    @if(mostrarEditarCadastrarRegitro){
+        <section class="pop-up">
+            <app-editar-cadastrar-registro
+            (fecharPopup)="fecharPopupRegistro()"></app-editar-cadastrar-registro>
         </section>
     }
 </main>

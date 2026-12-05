@@ -16,7 +16,7 @@
             }
         </div>
 
-        <app-botao-criar [fraseBotao]="'Criar Produto'"></app-botao-criar>
+        <app-botao-criar [fraseBotao]="'Criar Produto'" (click)="mostrarCadastrarProdutoFuncao()"></app-botao-criar>
 
         @if(produtoAberto){
             <section class="produto-aberto">
@@ -26,4 +26,13 @@
     </div>
 
     <app-acao-notificacao></app-acao-notificacao>
+
+    @if(mostrarCadastrarProduto){
+        <section class="pop-up">
+        <app-editar-cadastrar-produto
+        (fecharPopup)="fecharCadastrarProdutoFuncao()">
+        </app-editar-cadastrar-produto>
+
+        </section>
+    }
 </main>

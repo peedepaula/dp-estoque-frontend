@@ -9,6 +9,7 @@ import { Confirmacao } from '../confirmacao/confirmacao';
 })
 export class Registro {
   @Output() fecharPopup = new EventEmitter<void>();
+  @Output() mostrarPopupRegistro = new EventEmitter<void>();
 
   fecharPopupFuncao(){
     this.fecharPopup.emit();
@@ -18,6 +19,10 @@ export class Registro {
 
   mostrarApagarRegistro(){
     this.mostrarConfirmacao = true;
+  }
+
+  mostrarPopupRegistroFuncao(){
+    this.mostrarPopupRegistro.emit();
   }
 
   fecharPopupConfirmacao(){

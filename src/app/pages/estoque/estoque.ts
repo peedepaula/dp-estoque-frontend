@@ -4,15 +4,17 @@ import { ModeloProduto } from '../../layout/modelo-produto/modelo-produto';
 import { BotaoCriar } from '../../layout/botao-criar/botao-criar';
 import { Produto } from '../../popups/produto/produto';
 import { AcaoNotificacao } from '../../popups/acao-notificacao/acao-notificacao';
+import { EditarCadastrarProduto } from '../../popups/editar-cadastrar-produto/editar-cadastrar-produto';
 
 @Component({
   selector: 'app-estoque',
-  imports: [Nav, ModeloProduto, BotaoCriar, Produto, AcaoNotificacao],
+  imports: [Nav, ModeloProduto, BotaoCriar, Produto, AcaoNotificacao, EditarCadastrarProduto],
   templateUrl: './estoque.html',
   styleUrl: './estoque.scss',
 })
 export class Estoque {
   produtoAberto: boolean = false;
+  mostrarCadastrarProduto: boolean = false;
 
   mostrarProduto(){
     this.produtoAberto = true;
@@ -20,5 +22,13 @@ export class Estoque {
 
   fecharProduto(){
     this.produtoAberto = false;
+  }
+
+  mostrarCadastrarProdutoFuncao(){
+    this.mostrarCadastrarProduto = true;
+  }
+
+  fecharCadastrarProdutoFuncao(){
+    this.mostrarCadastrarProduto = false;
   }
 }

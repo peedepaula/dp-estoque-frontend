@@ -37,7 +37,7 @@
             </div>
 
             <div class="botoes">
-                <button class="botao">Editar</button>
+                <button class="botao" (click)="mostrarEditarProdutoFuncao()">Editar</button>
                 <button class="botao apagar" (click)="mostrarApagarProduto()">Apagar</button>
             </div>
         </div> 
@@ -77,6 +77,15 @@
         <section class="pop-up">
             <app-confirmacao
             (fecharPopup)="fecharPopupConfirmacao()"></app-confirmacao>
+        </section>
+    }
+
+    @if(mostrarEditarProduto){
+        <section class="pop-up">
+        <app-editar-cadastrar-produto
+        (fecharPopup)="fecharEditarProdutoFuncao()">
+        </app-editar-cadastrar-produto>
+
         </section>
     }
 </main>

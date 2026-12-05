@@ -1,1 +1,61 @@
-<p>editar-cadastrar-registro works!</p>
+<section class="corpo-popup">
+    <header class="header-pop-up">
+        <h3 class="titulo-popup">{{ editandoRegistro? 'Editar Registro' : 'Cadastrar Registro'}}</h3>
+        <button class="botao-x" (click)="fecharPopupFuncao()">
+            <div class="icon-x">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-x"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M18 6l-12 12" /><path d="M6 6l12 12" /></svg>
+            </div>
+        </button>
+    </header>
+
+    <div class="conteudo-popup">
+        <div class="coluna-input">
+            <p class="nome-dado">Valor:</p>
+            <div class="input-valor-icon">
+                <input type="text" placeholder="200,00" class="input-valor">
+                <h4 class="icon-valor">R$</h4>
+            </div>
+        </div>
+
+        <div class="coluna-input">
+            <p class="nome-dado">Descricao: <span class="opcional">(Opcional)</span></p>
+            <textarea class="descricao-registro" placeholder="Deixe uma descrição do produto ou do registro"></textarea>
+        </div>
+
+        <div class="grid-tipo-dado-produto">
+            <div class="coluna-input">
+                <p class="nome-dado">Produto:</p>
+
+                <div class="fundo-input-padrao">
+                    <div class="icon-input">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-box"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M12 3l8 4.5l0 9l-8 4.5l-8 -4.5l0 -9l8 -4.5" /><path d="M12 12l8 -4.5" /><path d="M12 12l0 9" /><path d="M12 12l-8 -4.5" /></svg>
+                    </div>
+                    <input type="text" class="input-padrao" placeholder="Ex: Chapa de açõ">
+                </div>
+            </div>
+
+            <div class="coluna-input">
+                <p class="nome-dado">Quantidade:</p>
+
+                <div class="fundo-input-padrao">
+                    <div class="icon-input">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-layout-dashboard"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M5 4h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1v-6a1 1 0 0 1 1 -1" /><path d="M5 16h4a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1v-2a1 1 0 0 1 1 -1" /><path d="M15 12h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1v-6a1 1 0 0 1 1 -1" /><path d="M15 4h4a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1v-2a1 1 0 0 1 1 -1" /></svg>
+                    </div>
+                    <input type="text" class="input-padrao" placeholder="Ex: 12">
+                </div>
+            </div> 
+        </div>
+
+
+        <div class="coluna-input">
+            <p class="nome-dado">Tipo:</p>
+            <div class="grid-tipo-dado-produto">
+                <button class="botao-tipo" [class.venda-ativa]="tipoRegistro === 'venda'" (click)="tipoRegistro = 'venda'">Venda</button>
+                <button class="botao-tipo compra" [class.compra-ativa]="tipoRegistro === 'compra'" (click)="tipoRegistro = 'compra'">Compra</button>
+            </div>
+        </div>
+
+        <button class="salvar">{{editandoRegistro? 'Salvar' : 'Cadastrar'}}</button>
+    </div>
+
+</section>
