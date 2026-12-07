@@ -5,10 +5,11 @@ import { DadosRegistros } from '../../layout/dados-registros/dados-registros';
 import { BotaoCriar } from '../../layout/botao-criar/botao-criar';
 import { Registro } from '../../popups/registro/registro';
 import { EditarCadastrarRegistro } from '../../popups/editar-cadastrar-registro/editar-cadastrar-registro';
+import { InputPesquisa } from '../../layout/input-pesquisa/input-pesquisa';
 
 @Component({
   selector: 'app-registros',
-  imports: [Nav, ModeloRegistro, DadosRegistros, BotaoCriar, Registro, EditarCadastrarRegistro],
+  imports: [Nav, ModeloRegistro, DadosRegistros, BotaoCriar, Registro, EditarCadastrarRegistro, InputPesquisa],
   templateUrl: './registros.html',
   styleUrl: './registros.scss',
 })

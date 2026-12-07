@@ -13,10 +13,16 @@
 
         <div class="registros">
             <div class="fundo-registros">
-                @for (registro of [].constructor(12); track $index) {
-                    <app-modelo-registro
-                    (mostrarRegistro)="mostrarRegistroFuncao()"></app-modelo-registro>
-                }
+                <div class="header-registros">
+                    <app-input-pesquisa></app-input-pesquisa>
+                </div>
+
+                <div class="area-rolavel-registros">
+                    @for (registro of [].constructor(12); track $index) {
+                        <app-modelo-registro
+                        (mostrarRegistro)="mostrarRegistroFuncao()"></app-modelo-registro>
+                    }
+                </div>
             </div>
 
             <app-dados-registros></app-dados-registros>

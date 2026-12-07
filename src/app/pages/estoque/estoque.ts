@@ -5,10 +5,11 @@ import { BotaoCriar } from '../../layout/botao-criar/botao-criar';
 import { Produto } from '../../popups/produto/produto';
 import { AcaoNotificacao } from '../../popups/acao-notificacao/acao-notificacao';
 import { EditarCadastrarProduto } from '../../popups/editar-cadastrar-produto/editar-cadastrar-produto';
+import { InputPesquisa } from '../../layout/input-pesquisa/input-pesquisa';
 
 @Component({
   selector: 'app-estoque',
-  imports: [Nav, ModeloProduto, BotaoCriar, Produto, AcaoNotificacao, EditarCadastrarProduto],
+  imports: [Nav, ModeloProduto, BotaoCriar, Produto, AcaoNotificacao, EditarCadastrarProduto, InputPesquisa],
   templateUrl: './estoque.html',
   styleUrl: './estoque.scss',
 })

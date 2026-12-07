@@ -31,7 +31,9 @@
                 width: 60px;
                 height: 60px;
             }
+            
         }
+
 
         .registros{
             display: grid;
@@ -40,16 +42,32 @@
 
             .fundo-registros{
                 width: 100%;
-                max-height: calc(100vh - 150px);
-                overflow-y: auto;
+                height: calc(100vh - 150px);
                 background-color: var(--cor-subfundo-padrao);
                 border: solid 1px var(--cor-borda-componente);
                 border-radius: 5px; 
                 display: flex;
                 flex-direction: column;
-                gap: 10px;
+                gap: 16px;
                 padding: 16px;
                 box-sizing: border-box;
+
+                .header-registros{
+                    width: 100%;
+                    height: 46px;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                }
+
+                .area-rolavel-registros{
+                    width: 100%;
+                    max-height: calc(100vh - 191px);
+                    overflow-y: auto;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+                }
             }
         }
     }

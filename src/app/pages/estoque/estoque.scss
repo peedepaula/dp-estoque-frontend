@@ -18,20 +18,28 @@
         box-sizing: border-box;
         padding: 32px;
 
-        .titulo-sessao{
-            font-size: 48px;
-            font-weight: 700;
-            color: var(--cor-texto-tema);
+        .header-titulo-sessao{
             display: flex;
             flex-direction: row;
             align-items: center;
-            gap: 16px;
+            justify-content: space-between;
 
-            .icon-sessao{
-                width: 60px;
-                height: 60px;
+            .titulo-sessao{
+                font-size: 48px;
+                font-weight: 700;
+                color: var(--cor-texto-tema);
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+                gap: 16px;
+    
+                .icon-sessao{
+                    width: 60px;
+                    height: 60px;
+                }
             }
         }
+
 
         .produtos{
             display: grid;
